@@ -1,42 +1,42 @@
 [[Deno]]
 arch = "aarch64"
-git-tree-sha1 = "eadbaa9cdea55c5ebbc97f3d382411dcacbc3a39"
+git-tree-sha1 = "fb24fbda6a70486a705773f269b0a90a2a8c1838"
 os = "macos"
 
     [[Deno.download]]
-    sha256 = "c2f0043df1c019645e4ccd9357132a7aae17088bfff8cedbed7420d47a1a3ee3"
-    url = "https://github.com/JuliaBinaryWrappers/Deno_jll.jl/releases/download/Deno-v2.9.7+0/Deno.v2.9.7.aarch64-apple-darwin.tar.gz"
+    sha256 = "6f8aa789d364efab1d993291f175d6547b2c1d8a8ec8e289eb1efc724707cb61"
+    url = "https://github.com/JuliaBinaryWrappers/Deno_jll.jl/releases/download/Deno-v2.9.8+0/Deno.v2.9.8.aarch64-apple-darwin.tar.gz"
 [[Deno]]
 arch = "aarch64"
-git-tree-sha1 = "cad0011ca4299aa4959aea4e3db60066691170c4"
+git-tree-sha1 = "8a1dce432f876bfbe5211155fe8cb1247ad25f07"
 libc = "glibc"
 os = "linux"
 
     [[Deno.download]]
-    sha256 = "c89e8dde502cd95b892c73bcfcd45e231f4febeb99627e602e08a2087b7f142c"
-    url = "https://github.com/JuliaBinaryWrappers/Deno_jll.jl/releases/download/Deno-v2.9.7+0/Deno.v2.9.7.aarch64-linux-gnu.tar.gz"
+    sha256 = "f4beb2667c73a607a809e564cc98d2270a1942ac6422a42734b01bed01602188"
+    url = "https://github.com/JuliaBinaryWrappers/Deno_jll.jl/releases/download/Deno-v2.9.8+0/Deno.v2.9.8.aarch64-linux-gnu.tar.gz"
 [[Deno]]
 arch = "x86_64"
-git-tree-sha1 = "3ffb576d81ae9f730842ffc9724e0ba153515342"
+git-tree-sha1 = "9ca19563f9a551f715b919d278d96609311787f0"
 os = "macos"
 
     [[Deno.download]]
-    sha256 = "71eab642d33ad3c68f443a977dbb3cb562fb7212ab573e844a5fac8ed4d96ccb"
-    url = "https://github.com/JuliaBinaryWrappers/Deno_jll.jl/releases/download/Deno-v2.9.7+0/Deno.v2.9.7.x86_64-apple-darwin.tar.gz"
+    sha256 = "e4bbf8601f2447598e8976707460814ddcb83f39f8f339932522386fc7444239"
+    url = "https://github.com/JuliaBinaryWrappers/Deno_jll.jl/releases/download/Deno-v2.9.8+0/Deno.v2.9.8.x86_64-apple-darwin.tar.gz"
 [[Deno]]
 arch = "x86_64"
-git-tree-sha1 = "93d34070c2b1aad0fa7ca03774f848664ac498e8"
+git-tree-sha1 = "eba49252029d703f88167b82b26b70272c05e96d"
 libc = "glibc"
 os = "linux"
 
     [[Deno.download]]
-    sha256 = "6b9246144128e176b448e6f4191c499f7c21b1d17f2e7c99da90e085163a31a1"
-    url = "https://github.com/JuliaBinaryWrappers/Deno_jll.jl/releases/download/Deno-v2.9.7+0/Deno.v2.9.7.x86_64-linux-gnu.tar.gz"
+    sha256 = "8958a46e0289c6a295839baf0ee39b4c9b794c1de1d731ee51ebb6c0f89c7d3f"
+    url = "https://github.com/JuliaBinaryWrappers/Deno_jll.jl/releases/download/Deno-v2.9.8+0/Deno.v2.9.8.x86_64-linux-gnu.tar.gz"
 [[Deno]]
 arch = "x86_64"
-git-tree-sha1 = "ea5d8809331fe8693852ea3d61ffab44ce6994f6"
+git-tree-sha1 = "1a79af95cd6c24293de35f52a9be8ccb8cb78898"
 os = "windows"
 
     [[Deno.download]]
-    sha256 = "aa65b4c70c5884fddda15bc694d9fc762ae110e137f5a1d9869aff119739637f"
-    url = "https://github.com/JuliaBinaryWrappers/Deno_jll.jl/releases/download/Deno-v2.9.7+0/Deno.v2.9.7.x86_64-w64-mingw32.tar.gz"
+    sha256 = "eed57f98b7f4be190c8fe298a5802b56744eb57a598cf2c0e41bdb76904dc140"
+    url = "https://github.com/JuliaBinaryWrappers/Deno_jll.jl/releases/download/Deno-v2.9.8+0/Deno.v2.9.8.x86_64-w64-mingw32.tar.gz"
