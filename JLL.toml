@@ -1,0 +1,296 @@
+version = "2.9.9"
+format_version = "1.0"
+name = "Deno"
+julia_compat = "1.10"
+platform_augmentation_code = ""
+
+[[builds]]
+name = "Deno"
+platform = "x86_64-linux-gnu"
+deps = []
+lazy = "false"
+src_version = "2.9.9"
+
+    [builds.artifact]
+    treehash = "sha1:60166a925b6e3660ed73af7269fbd8244bb89e7f"
+
+        [[builds.artifact.download_sources]]
+        tarball_hash = "sha256:a1c81063056b6a4b4a2b4e46a2d92fe18003f3d5f6a8687391931dc42cdd8318"
+        url = "https://github.com/JuliaBinaryWrappers/Deno_jll.jl/releases/download/Deno-v2.9.9/Deno.v2.9.9.x86_64-linux-gnu.tar.gz"
+
+    [[builds.licenses]]
+    filename = "LICENSE.md"
+    license_type = "MIT"
+    license_text = """MIT License\n\nCopyright 2018-2026 the Deno authors\n\nPermission is hereby granted, free of charge, to any person obtaining a copy of\nthis software and associated documentation files (the \"Software\"), to deal in\nthe Software without restriction, including without limitation the rights to\nuse, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of\nthe Software, and to permit persons to whom the Software is furnished to do so,\nsubject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS\nFOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR\nCOPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER\nIN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN\nCONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.\n"""
+
+    [[builds.products]]
+    path = "bin/deno"
+    type = "executable"
+    name = "deno"
+
+    [builds.auxilliary_artifacts.extract_log]
+    treehash = "sha1:bec28e0d2e0168b6b198b3b50f081ce77dcb9cb7"
+
+        [[builds.auxilliary_artifacts.extract_log.download_sources]]
+        tarball_hash = "sha256:a00fd2442e35b0668eddb3fd01d5fd5e24ff487ca229f3839fdaee8a29335474"
+        url = "https://github.com/JuliaBinaryWrappers/Deno_jll.jl/releases/download/Deno-v2.9.9/Deno-extract_log.v2.9.9.x86_64-linux-gnu.tar.gz"
+
+    [builds.auxilliary_artifacts.build_log]
+    treehash = "sha1:d6a70c2648c90b2fe6ac76e68f85efecc4b38cce"
+
+        [[builds.auxilliary_artifacts.build_log.download_sources]]
+        tarball_hash = "sha256:c4a032500e0277915903c1015f70af2a5656706d533c5f2b82b98cb27daef95a"
+        url = "https://github.com/JuliaBinaryWrappers/Deno_jll.jl/releases/download/Deno-v2.9.9/Deno-build_log.v2.9.9.x86_64-linux-gnu.tar.gz"
+
+    [[builds.sources]]
+    treehash = "sha1:0453076a849625e1ad2f461588cc3a889ce13600"
+    url = "https://github.com/denoland/deno/releases/download/v2.9.9/deno-x86_64-unknown-linux-gnu.zip"
+    [[builds.sources]]
+    treehash = "sha1:a729d13e2ba6e5f38206518f63691a0edb38b64c"
+    url = "https://github.com/denoland/deno/releases/download/v2.9.9/deno-aarch64-unknown-linux-gnu.zip"
+    [[builds.sources]]
+    treehash = "sha1:d9632376925e519eb7902c811f1093ea6a68724b"
+    url = "https://github.com/denoland/deno/releases/download/v2.9.9/deno-x86_64-apple-darwin.zip"
+    [[builds.sources]]
+    treehash = "sha1:3d6b108e99835d1a0bf0214caf8813a0ba4edd76"
+    url = "https://github.com/denoland/deno/releases/download/v2.9.9/deno-aarch64-apple-darwin.zip"
+    [[builds.sources]]
+    treehash = "sha1:7b58158623a7229029119db73a933a36e5a1288c"
+    url = "https://github.com/denoland/deno/releases/download/v2.9.9/deno-x86_64-pc-windows-msvc.zip"
+    [[builds.sources]]
+    treehash = "sha1:749c1e584df24b69da6a46c03a7816c0696c500b"
+    url = "https://github.com/denoland/deno/releases/download/v2.9.9/deno_src.tar.gz"
+
+    [builds.callback_defs]
+[[builds]]
+name = "Deno"
+platform = "aarch64-linux-gnu"
+deps = []
+lazy = "false"
+src_version = "2.9.9"
+
+    [builds.artifact]
+    treehash = "sha1:c8a4c01b863b56711e54b9425006bced7b10972a"
+
+        [[builds.artifact.download_sources]]
+        tarball_hash = "sha256:63af56530078d6e8baeb6dc3fae553f3fc374903541ea7c31889790351480574"
+        url = "https://github.com/JuliaBinaryWrappers/Deno_jll.jl/releases/download/Deno-v2.9.9/Deno.v2.9.9.aarch64-linux-gnu.tar.gz"
+
+    [[builds.licenses]]
+    filename = "LICENSE.md"
+    license_type = "MIT"
+    license_text = """MIT License\n\nCopyright 2018-2026 the Deno authors\n\nPermission is hereby granted, free of charge, to any person obtaining a copy of\nthis software and associated documentation files (the \"Software\"), to deal in\nthe Software without restriction, including without limitation the rights to\nuse, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of\nthe Software, and to permit persons to whom the Software is furnished to do so,\nsubject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS\nFOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR\nCOPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER\nIN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN\nCONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.\n"""
+
+    [[builds.products]]
+    path = "bin/deno"
+    type = "executable"
+    name = "deno"
+
+    [builds.auxilliary_artifacts.extract_log]
+    treehash = "sha1:7cf2d80262001cd67a35b69bf00c5c798cfff78b"
+
+        [[builds.auxilliary_artifacts.extract_log.download_sources]]
+        tarball_hash = "sha256:cda05701d418e1c2be642d37b779f52ce255d98d7771db053d68edf87107a33f"
+        url = "https://github.com/JuliaBinaryWrappers/Deno_jll.jl/releases/download/Deno-v2.9.9/Deno-extract_log.v2.9.9.aarch64-linux-gnu.tar.gz"
+
+    [builds.auxilliary_artifacts.build_log]
+    treehash = "sha1:8aa5ff47d3da0f8edf6d06b5731cf6f3f77e3b9a"
+
+        [[builds.auxilliary_artifacts.build_log.download_sources]]
+        tarball_hash = "sha256:2d5396b8d02f4cc763cd7584785e72df3b97fabb73740297612de831d28aa8d9"
+        url = "https://github.com/JuliaBinaryWrappers/Deno_jll.jl/releases/download/Deno-v2.9.9/Deno-build_log.v2.9.9.aarch64-linux-gnu.tar.gz"
+
+    [[builds.sources]]
+    treehash = "sha1:0453076a849625e1ad2f461588cc3a889ce13600"
+    url = "https://github.com/denoland/deno/releases/download/v2.9.9/deno-x86_64-unknown-linux-gnu.zip"
+    [[builds.sources]]
+    treehash = "sha1:a729d13e2ba6e5f38206518f63691a0edb38b64c"
+    url = "https://github.com/denoland/deno/releases/download/v2.9.9/deno-aarch64-unknown-linux-gnu.zip"
+    [[builds.sources]]
+    treehash = "sha1:d9632376925e519eb7902c811f1093ea6a68724b"
+    url = "https://github.com/denoland/deno/releases/download/v2.9.9/deno-x86_64-apple-darwin.zip"
+    [[builds.sources]]
+    treehash = "sha1:3d6b108e99835d1a0bf0214caf8813a0ba4edd76"
+    url = "https://github.com/denoland/deno/releases/download/v2.9.9/deno-aarch64-apple-darwin.zip"
+    [[builds.sources]]
+    treehash = "sha1:7b58158623a7229029119db73a933a36e5a1288c"
+    url = "https://github.com/denoland/deno/releases/download/v2.9.9/deno-x86_64-pc-windows-msvc.zip"
+    [[builds.sources]]
+    treehash = "sha1:749c1e584df24b69da6a46c03a7816c0696c500b"
+    url = "https://github.com/denoland/deno/releases/download/v2.9.9/deno_src.tar.gz"
+
+    [builds.callback_defs]
+[[builds]]
+name = "Deno"
+platform = "x86_64-apple-darwin"
+deps = []
+lazy = "false"
+src_version = "2.9.9"
+
+    [builds.artifact]
+    treehash = "sha1:b7d54c4c1f5716521cbb840624ef2e5d16ede6d8"
+
+        [[builds.artifact.download_sources]]
+        tarball_hash = "sha256:960c84160a53cf23b7681bee35b9ce4d8a9b3f5283565a2c644a7e3f6377bf73"
+        url = "https://github.com/JuliaBinaryWrappers/Deno_jll.jl/releases/download/Deno-v2.9.9/Deno.v2.9.9.x86_64-apple-darwin.tar.gz"
+
+    [[builds.licenses]]
+    filename = "LICENSE.md"
+    license_type = "MIT"
+    license_text = """MIT License\n\nCopyright 2018-2026 the Deno authors\n\nPermission is hereby granted, free of charge, to any person obtaining a copy of\nthis software and associated documentation files (the \"Software\"), to deal in\nthe Software without restriction, including without limitation the rights to\nuse, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of\nthe Software, and to permit persons to whom the Software is furnished to do so,\nsubject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS\nFOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR\nCOPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER\nIN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN\nCONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.\n"""
+
+    [[builds.products]]
+    path = "bin/deno"
+    type = "executable"
+    name = "deno"
+
+    [builds.auxilliary_artifacts.extract_log]
+    treehash = "sha1:45340f9c626d13a0434d284ccda574dbe1ac39d4"
+
+        [[builds.auxilliary_artifacts.extract_log.download_sources]]
+        tarball_hash = "sha256:fd2c8b116f7dbd20b9b3d6f21c3762ace668f16f62d7147343b03b7e2defdd51"
+        url = "https://github.com/JuliaBinaryWrappers/Deno_jll.jl/releases/download/Deno-v2.9.9/Deno-extract_log.v2.9.9.x86_64-apple-darwin.tar.gz"
+
+    [builds.auxilliary_artifacts.build_log]
+    treehash = "sha1:380bc76e81662a8446e475699d57d85743765496"
+
+        [[builds.auxilliary_artifacts.build_log.download_sources]]
+        tarball_hash = "sha256:c771202adeba29f08971cac4622eadafeefef7e9e0eef15902243897a4abb70d"
+        url = "https://github.com/JuliaBinaryWrappers/Deno_jll.jl/releases/download/Deno-v2.9.9/Deno-build_log.v2.9.9.x86_64-apple-darwin.tar.gz"
+
+    [[builds.sources]]
+    treehash = "sha1:0453076a849625e1ad2f461588cc3a889ce13600"
+    url = "https://github.com/denoland/deno/releases/download/v2.9.9/deno-x86_64-unknown-linux-gnu.zip"
+    [[builds.sources]]
+    treehash = "sha1:a729d13e2ba6e5f38206518f63691a0edb38b64c"
+    url = "https://github.com/denoland/deno/releases/download/v2.9.9/deno-aarch64-unknown-linux-gnu.zip"
+    [[builds.sources]]
+    treehash = "sha1:d9632376925e519eb7902c811f1093ea6a68724b"
+    url = "https://github.com/denoland/deno/releases/download/v2.9.9/deno-x86_64-apple-darwin.zip"
+    [[builds.sources]]
+    treehash = "sha1:3d6b108e99835d1a0bf0214caf8813a0ba4edd76"
+    url = "https://github.com/denoland/deno/releases/download/v2.9.9/deno-aarch64-apple-darwin.zip"
+    [[builds.sources]]
+    treehash = "sha1:7b58158623a7229029119db73a933a36e5a1288c"
+    url = "https://github.com/denoland/deno/releases/download/v2.9.9/deno-x86_64-pc-windows-msvc.zip"
+    [[builds.sources]]
+    treehash = "sha1:749c1e584df24b69da6a46c03a7816c0696c500b"
+    url = "https://github.com/denoland/deno/releases/download/v2.9.9/deno_src.tar.gz"
+
+    [builds.callback_defs]
+[[builds]]
+name = "Deno"
+platform = "aarch64-apple-darwin"
+deps = []
+lazy = "false"
+src_version = "2.9.9"
+
+    [builds.artifact]
+    treehash = "sha1:08d4b694bf737dad179635f4d48fbd996da1c372"
+
+        [[builds.artifact.download_sources]]
+        tarball_hash = "sha256:6e4f8cfc3c891bbc5cb7823d6c962247a32945894bd76122a9f6afd3c447c548"
+        url = "https://github.com/JuliaBinaryWrappers/Deno_jll.jl/releases/download/Deno-v2.9.9/Deno.v2.9.9.aarch64-apple-darwin.tar.gz"
+
+    [[builds.licenses]]
+    filename = "LICENSE.md"
+    license_type = "MIT"
+    license_text = """MIT License\n\nCopyright 2018-2026 the Deno authors\n\nPermission is hereby granted, free of charge, to any person obtaining a copy of\nthis software and associated documentation files (the \"Software\"), to deal in\nthe Software without restriction, including without limitation the rights to\nuse, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of\nthe Software, and to permit persons to whom the Software is furnished to do so,\nsubject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS\nFOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR\nCOPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER\nIN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN\nCONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.\n"""
+
+    [[builds.products]]
+    path = "bin/deno"
+    type = "executable"
+    name = "deno"
+
+    [builds.auxilliary_artifacts.extract_log]
+    treehash = "sha1:0e9d5cdc560efca82e6b78d967184da603e5f6fc"
+
+        [[builds.auxilliary_artifacts.extract_log.download_sources]]
+        tarball_hash = "sha256:d27ad8b6c8a2782c0f708ceacb89b34f99fab860b87fd2fd7a28e4079325a89e"
+        url = "https://github.com/JuliaBinaryWrappers/Deno_jll.jl/releases/download/Deno-v2.9.9/Deno-extract_log.v2.9.9.aarch64-apple-darwin.tar.gz"
+
+    [builds.auxilliary_artifacts.build_log]
+    treehash = "sha1:e0c442494ccb0dfc434b7e729019f2486deac6d6"
+
+        [[builds.auxilliary_artifacts.build_log.download_sources]]
+        tarball_hash = "sha256:51ea1db5c26d98f0df4bcb32d212cc155e1c493113dd230a5b11a6bbc19871c4"
+        url = "https://github.com/JuliaBinaryWrappers/Deno_jll.jl/releases/download/Deno-v2.9.9/Deno-build_log.v2.9.9.aarch64-apple-darwin.tar.gz"
+
+    [[builds.sources]]
+    treehash = "sha1:0453076a849625e1ad2f461588cc3a889ce13600"
+    url = "https://github.com/denoland/deno/releases/download/v2.9.9/deno-x86_64-unknown-linux-gnu.zip"
+    [[builds.sources]]
+    treehash = "sha1:a729d13e2ba6e5f38206518f63691a0edb38b64c"
+    url = "https://github.com/denoland/deno/releases/download/v2.9.9/deno-aarch64-unknown-linux-gnu.zip"
+    [[builds.sources]]
+    treehash = "sha1:d9632376925e519eb7902c811f1093ea6a68724b"
+    url = "https://github.com/denoland/deno/releases/download/v2.9.9/deno-x86_64-apple-darwin.zip"
+    [[builds.sources]]
+    treehash = "sha1:3d6b108e99835d1a0bf0214caf8813a0ba4edd76"
+    url = "https://github.com/denoland/deno/releases/download/v2.9.9/deno-aarch64-apple-darwin.zip"
+    [[builds.sources]]
+    treehash = "sha1:7b58158623a7229029119db73a933a36e5a1288c"
+    url = "https://github.com/denoland/deno/releases/download/v2.9.9/deno-x86_64-pc-windows-msvc.zip"
+    [[builds.sources]]
+    treehash = "sha1:749c1e584df24b69da6a46c03a7816c0696c500b"
+    url = "https://github.com/denoland/deno/releases/download/v2.9.9/deno_src.tar.gz"
+
+    [builds.callback_defs]
+[[builds]]
+name = "Deno"
+platform = "x86_64-w64-mingw32"
+deps = []
+lazy = "false"
+src_version = "2.9.9"
+
+    [builds.artifact]
+    treehash = "sha1:91713c95f5beb4c009e6beee01346e1edcb2a997"
+
+        [[builds.artifact.download_sources]]
+        tarball_hash = "sha256:dce93cb3856cea0af812d9d0aebfe3a72e8711284b547ba8a9fb94f036826d8e"
+        url = "https://github.com/JuliaBinaryWrappers/Deno_jll.jl/releases/download/Deno-v2.9.9/Deno.v2.9.9.x86_64-w64-mingw32.tar.gz"
+
+    [[builds.licenses]]
+    filename = "LICENSE.md"
+    license_type = "MIT"
+    license_text = """MIT License\n\nCopyright 2018-2026 the Deno authors\n\nPermission is hereby granted, free of charge, to any person obtaining a copy of\nthis software and associated documentation files (the \"Software\"), to deal in\nthe Software without restriction, including without limitation the rights to\nuse, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of\nthe Software, and to permit persons to whom the Software is furnished to do so,\nsubject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS\nFOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR\nCOPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER\nIN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN\nCONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.\n"""
+
+    [[builds.products]]
+    path = "bin/deno.exe"
+    type = "executable"
+    name = "deno"
+
+    [builds.auxilliary_artifacts.extract_log]
+    treehash = "sha1:5a7b606d7fcf116fa8c8e176a56be782727e6569"
+
+        [[builds.auxilliary_artifacts.extract_log.download_sources]]
+        tarball_hash = "sha256:df11f61fff4d51247d6b189f7b258e7607b5c65d07b5f3da431ee6ddda77beb8"
+        url = "https://github.com/JuliaBinaryWrappers/Deno_jll.jl/releases/download/Deno-v2.9.9/Deno-extract_log.v2.9.9.x86_64-w64-mingw32.tar.gz"
+
+    [builds.auxilliary_artifacts.build_log]
+    treehash = "sha1:9ad00f6d95ee294399ffa1c15fc83174df0deaf5"
+
+        [[builds.auxilliary_artifacts.build_log.download_sources]]
+        tarball_hash = "sha256:3359fbbd2a9e415e999878d3fc96f6b0e81d00d0e17d02aa1379d198cec03d63"
+        url = "https://github.com/JuliaBinaryWrappers/Deno_jll.jl/releases/download/Deno-v2.9.9/Deno-build_log.v2.9.9.x86_64-w64-mingw32.tar.gz"
+
+    [[builds.sources]]
+    treehash = "sha1:0453076a849625e1ad2f461588cc3a889ce13600"
+    url = "https://github.com/denoland/deno/releases/download/v2.9.9/deno-x86_64-unknown-linux-gnu.zip"
+    [[builds.sources]]
+    treehash = "sha1:a729d13e2ba6e5f38206518f63691a0edb38b64c"
+    url = "https://github.com/denoland/deno/releases/download/v2.9.9/deno-aarch64-unknown-linux-gnu.zip"
+    [[builds.sources]]
+    treehash = "sha1:d9632376925e519eb7902c811f1093ea6a68724b"
+    url = "https://github.com/denoland/deno/releases/download/v2.9.9/deno-x86_64-apple-darwin.zip"
+    [[builds.sources]]
+    treehash = "sha1:3d6b108e99835d1a0bf0214caf8813a0ba4edd76"
+    url = "https://github.com/denoland/deno/releases/download/v2.9.9/deno-aarch64-apple-darwin.zip"
+    [[builds.sources]]
+    treehash = "sha1:7b58158623a7229029119db73a933a36e5a1288c"
+    url = "https://github.com/denoland/deno/releases/download/v2.9.9/deno-x86_64-pc-windows-msvc.zip"
+    [[builds.sources]]
+    treehash = "sha1:749c1e584df24b69da6a46c03a7816c0696c500b"
+    url = "https://github.com/denoland/deno/releases/download/v2.9.9/deno_src.tar.gz"
+
+    [builds.callback_defs]
